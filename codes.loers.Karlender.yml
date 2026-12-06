@@ -1,6 +1,6 @@
 app-id: codes.loers.Karlender
 runtime: org.gnome.Platform
-runtime-version: "49"
+runtime-version: "51"
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.rust-stable
@@ -29,6 +29,6 @@ modules:
       - make -C target/gra-gen install
     sources:
       - type: archive
-        url: "https://gitlab.com/api/v4/projects/32697518/packages/generic/karlender/0.10.11/karlender-0.10.11.tar.xz"
-        sha256: "d2b1edc6ffe959add2bd444bc20faef332dc3a90f3873304c1a74c59fba559a0"
+        url: https://gitlab.com/api/v4/projects/32697518/packages/generic/karlender/0.10.11/karlender-0.10.11.tar.xz
+        sha256: d2b1edc6ffe959add2bd444bc20faef332dc3a90f3873304c1a74c59fba559a0
 
